@@ -1,0 +1,23 @@
+.mobile-nav { display:none; }
+@media (max-width: 1100px) {
+  .hero, .dashboard-grid, .profile-grid, .tracker-shell, .job-detail-shell { grid-template-columns: 1fr; }
+  .sidebar { display:none; }
+  .dashboard-shell { display:block; }
+  .main-content { padding: 18px; }
+  .mobile-nav { display:flex; justify-content:space-between; gap:10px; margin-top:16px; flex-wrap:wrap; }
+}
+@media (max-width: 860px) {
+  .nav-links, .nav-actions .btn, .nav-actions .icon-btn:not(.menu-toggle) { display:none; }
+  .menu-toggle { display:grid; }
+  .feature-grid, .grid-3, .company-grid-page, .note-grid, .stats-strip { grid-template-columns: 1fr; }
+  .filters { grid-template-columns: 1fr 1fr; }
+  .section-title { flex-direction:column; align-items:flex-start; }
+  .form-row, .widget-grid, .quick-actions { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .hero { padding-top: 60px; }
+  .hero-actions, .job-actions, .company-actions, .upload-actions { flex-direction:column; align-items:stretch; }
+  .stats-row { grid-template-columns: 1fr; }
+  .filters { grid-template-columns: 1fr; }
+  .container { width: min(100% - 22px, 1200px); }
+}

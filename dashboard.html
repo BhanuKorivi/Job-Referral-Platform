@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | FreshHire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen"><div class="loader"></div></div>
+    <div class="dashboard-shell">
+      <aside class="sidebar">
+        <a class="brand" href="index.html" style="margin-bottom: 24px; display:inline-flex;"><span class="brand-mark"><i class="fa-solid fa-rocket"></i></span> FreshHire</a>
+        <div class="sidebar-links">
+          <a class="active" href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+          <a href="jobs.html"><i class="fa-solid fa-briefcase"></i> Jobs</a>
+          <a href="companies.html"><i class="fa-solid fa-building"></i> Companies</a>
+          <a href="tracker.html"><i class="fa-solid fa-chart-line"></i> Tracker</a>
+          <a href="resume.html"><i class="fa-solid fa-file-lines"></i> Resume</a>
+          <a href="notes.html"><i class="fa-solid fa-bookmark"></i> Notes</a>
+          <a href="analytics.html"><i class="fa-solid fa-chart-pie"></i> Analytics</a>
+          <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+          <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+          <a href="saved.html"><i class="fa-solid fa-bookmark"></i> Saved Jobs</a>
+          <a href="index.html" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+        </div>
+      </aside>
+      <main class="main-content">
+        <div class="navbar" style="padding:0 0 16px;">
+          <div>
+            <h2 style="margin:0;">Welcome back, Ananya</h2>
+            <p style="margin:4px 0 0; color:var(--muted);">Your next opportunity is waiting.</p>
+          </div>
+          <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+            <a class="btn btn-primary" href="jobs.html">Explore Jobs</a>
+          </div>
+        </div>
+
+        <section class="dashboard-hero card">
+          <div class="badge success"><i class="fa-solid fa-sparkles"></i> Profile completion 82%</div>
+          <h3 class="hero-title">Your referral-ready profile is getting stronger every week.</h3>
+          <p style="color:var(--muted);">Add one project and one certification to unlock more recruiter attention this month.</p>
+          <div class="quick-actions">
+            <div class="quick-action-card"><strong>Resume score</strong><div class="value">86/100</div><div class="subtext">LinkedIn-ready and ATS-friendly</div></div>
+            <div class="quick-action-card"><strong>Upcoming interviews</strong><div class="value">3</div><div class="subtext">Next in 2 days</div></div>
+          </div>
+        </section>
+
+        <section class="widget-grid" style="margin-top:20px;">
+          <div class="metric-card card">
+            <div class="badge"><i class="fa-solid fa-paper-plane"></i> Applications</div>
+            <div class="value">24</div>
+            <div class="subtext">12 active • 6 interviews • 2 offers</div>
+          </div>
+          <div class="metric-card card">
+            <div class="badge success"><i class="fa-solid fa-users"></i> Referrals</div>
+            <div class="value">8</div>
+            <div class="subtext">5 accepted • 3 pending</div>
+          </div>
+          <div class="metric-card card">
+            <div class="badge warning"><i class="fa-solid fa-clock"></i> Interviews</div>
+            <div class="value">6</div>
+            <div class="subtext">2 in the next 48 hours</div>
+          </div>
+          <div class="metric-card card">
+            <div class="badge danger"><i class="fa-solid fa-bell"></i> Alerts</div>
+            <div class="value">4</div>
+            <div class="subtext">Recruiter follow-ups</div>
+          </div>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="card panel">
+            <div class="section-title"><div><h3>Recent applications</h3><p>Keep momentum in your hiring pipeline</p></div><a class="helper-link" href="tracker.html">View tracker</a></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Date</th></tr></thead>
+                <tbody id="recentApplicationsTable"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card panel">
+            <div class="section-title"><div><h3>Upcoming interviews</h3><p>Stay prepared for tomorrow</p></div></div>
+            <div class="timeline-list" id="upcomingInterviews"></div>
+          </div>
+        </section>
+
+        <section class="dashboard-grid" style="margin-top:20px;">
+          <div class="card panel">
+            <div class="section-title"><div><h3>Recommended jobs</h3><p>Perfect matches based on your profile</p></div></div>
+            <div id="recommendedJobs"></div>
+          </div>
+          <div class="card panel">
+            <div class="section-title"><div><h3>Activity timeline</h3><p>Your recent momentum</p></div></div>
+            <div class="timeline-list">
+              <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Resume updated</strong><div class="subtext">2 hours ago</div></div></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Referral requested at Shopify</strong><div class="subtext">Yesterday</div></div></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Interview scheduled with Notion</strong><div class="subtext">3 days ago</div></div></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="js/app.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/jobs.js"></script>
+  </body>
+</html>

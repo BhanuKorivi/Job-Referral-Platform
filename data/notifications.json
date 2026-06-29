@@ -1,0 +1,7 @@
+[
+  {"id":1,"title":"Referral update","message":"Your request at Stripe is under review.","read":false},
+  {"id":2,"title":"Interview reminder","message":"Your session with Notion is tomorrow at 11:00 AM.","read":false},
+  {"id":3,"title":"Resume score improved","message":"Your resume is now 86/100 and more ATS-friendly.","read":true},
+  {"id":4,"title":"New opportunity","message":"A new entry-level role matched your skills.","read":false},
+  {"id":5,"title":"Profile update","message":"Add an extra project to increase recruiter visibility.","read":true}
+]

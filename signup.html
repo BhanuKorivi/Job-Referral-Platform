@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup | FreshHire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen"><div class="loader"></div></div>
+    <div class="container">
+      <div class="form-card glass card">
+        <div class="auth-head">
+          <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-rocket"></i></span> FreshHire</a>
+          <h2 style="margin-bottom: 8px;">Create your account</h2>
+          <p style="color: var(--muted);">Start your first career move with confidence.</p>
+        </div>
+        <form id="signupForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First name</label>
+              <input id="firstName" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last name</label>
+              <input id="lastName" type="text" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input id="signupEmail" type="email" required />
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input id="signupPassword" type="password" required />
+          </div>
+          <button class="btn btn-primary" style="width:100%; margin-top: 10px;" type="submit">Create account</button>
+        </form>
+        <p style="margin-top: 16px; text-align:center; color: var(--muted);">Already have an account? <a class="helper-link" href="login.html">Login</a></p>
+      </div>
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

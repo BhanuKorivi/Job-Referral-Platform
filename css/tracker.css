@@ -1,0 +1,9 @@
+.tracker-shell { display:grid; grid-template-columns: 1.15fr .85fr; gap: 20px; }
+.stats-strip { display:grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.note-grid { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.note-card.pinned { border: 1px solid rgba(37,99,235,.24); }
+.note-actions { display:flex; justify-content:flex-end; gap: 8px; margin-top: 10px; }
+.resume-dropzone { border: 2px dashed var(--border); border-radius: 24px; padding: 26px; text-align:center; color: var(--muted); background: rgba(37,99,235,.04); }
+.resume-dropzone.dragover { border-color: var(--primary); background: rgba(37,99,235,.11); }
+.resume-preview { margin-top: 16px; padding: 18px; border-radius: 20px; background: rgba(16,185,129,.08); }
+.upload-actions { display:flex; gap: 12px; flex-wrap:wrap; margin-top: 16px; }

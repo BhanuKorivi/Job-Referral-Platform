@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Product Analyst",
+    "company": "Stripe",
+    "location": "Remote",
+    "salary": 92000,
+    "experience": "Entry-level",
+    "category": "Analytics",
+    "tags": ["SQL", "Excel", "Analytics"],
+    "type": "Full-time"
+  },
+  {
+    "id": 2,
+    "title": "Associate Software Engineer",
+    "company": "Linear",
+    "location": "New York",
+    "salary": 78000,
+    "experience": "Internship",
+    "category": "Engineering",
+    "tags": ["JavaScript", "React", "APIs"],
+    "type": "Internship"
+  },
+  {
+    "id": 3,
+    "title": "Customer Success Associate",
+    "company": "Notion",
+    "location": "Remote",
+    "salary": 70000,
+    "experience": "Entry-level",
+    "category": "Customer Success",
+    "tags": ["Communication", "CRM", "Support"],
+    "type": "Full-time"
+  },
+  {
+    "id": 4,
+    "title": "Operations Analyst",
+    "company": "Airbnb",
+    "location": "Austin",
+    "salary": 86000,
+    "experience": "Entry-level",
+    "category": "Operations",
+    "tags": ["Operations", "Excel", "Reporting"],
+    "type": "Full-time"
+  },
+  {
+    "id": 5,
+    "title": "Data Coordinator",
+    "company": "Dropbox",
+    "location": "Hybrid",
+    "salary": 74000,
+    "experience": "Entry-level",
+    "category": "Data",
+    "tags": ["Python", "SQL", "Dashboards"],
+    "type": "Hybrid"
+  },
+  {
+    "id": 6,
+    "title": "Growth Marketing Intern",
+    "company": "Plaid",
+    "location": "Remote",
+    "salary": 64000,
+    "experience": "Internship",
+    "category": "Marketing",
+    "tags": ["Campaigns", "Social", "Analytics"],
+    "type": "Internship"
+  }
+]

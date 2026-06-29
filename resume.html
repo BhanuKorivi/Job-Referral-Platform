@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Manager | FreshHire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/tracker.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen"><div class="loader"></div></div>
+    <div class="dashboard-shell">
+      <aside class="sidebar">
+        <a class="brand" href="index.html" style="margin-bottom: 24px; display:inline-flex;"><span class="brand-mark"><i class="fa-solid fa-rocket"></i></span> FreshHire</a>
+        <div class="sidebar-links">
+          <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+          <a href="jobs.html"><i class="fa-solid fa-briefcase"></i> Jobs</a>
+          <a href="companies.html"><i class="fa-solid fa-building"></i> Companies</a>
+          <a href="tracker.html"><i class="fa-solid fa-chart-line"></i> Tracker</a>
+          <a class="active" href="resume.html"><i class="fa-solid fa-file-lines"></i> Resume</a>
+          <a href="notes.html"><i class="fa-solid fa-bookmark"></i> Notes</a>
+          <a href="analytics.html"><i class="fa-solid fa-chart-pie"></i> Analytics</a>
+          <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+          <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+        </div>
+      </aside>
+      <main class="main-content">
+        <div class="navbar" style="padding:0 0 16px;">
+          <div>
+            <h2 style="margin:0;">Resume manager</h2>
+            <p style="margin:4px 0 0; color:var(--muted);">Upload, preview, replace, and download your resume.</p>
+          </div>
+          <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+            <a class="btn btn-primary" href="dashboard.html">Back to dashboard</a>
+          </div>
+        </div>
+        <section class="card panel">
+          <div class="resume-dropzone" id="resumeDropzone">
+            <i class="fa-solid fa-cloud-arrow-up" style="font-size: 2rem; color: var(--primary);"></i>
+            <h3 style="margin-bottom: 8px;">Drag & drop your resume here</h3>
+            <p>PDF, DOCX, and TXT supported.</p>
+            <input type="file" id="resumeFileInput" accept=".pdf,.doc,.docx,.txt" hidden />
+            <div class="upload-actions"><button class="btn btn-primary" id="resumeBrowseBtn">Choose file</button><button class="btn btn-outline" id="resumeSaveBtn">Save locally</button></div>
+          </div>
+          <div class="resume-preview" id="resumePreview"></div>
+        </section>
+      </main>
+    </div>
+    <script src="js/app.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/resume.js"></script>
+  </body>
+</html>

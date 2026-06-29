@@ -1,0 +1,7 @@
+[
+  {"id":1,"company":"Stripe","role":"Product Analyst","status":"Interview","interviewDate":"2026-07-04","appliedDate":"2026-06-21"},
+  {"id":2,"company":"Linear","role":"Software Engineer Intern","status":"Applied","interviewDate":"","appliedDate":"2026-06-22"},
+  {"id":3,"company":"Notion","role":"Customer Success Associate","status":"Offer","interviewDate":"2026-07-08","appliedDate":"2026-06-17"},
+  {"id":4,"company":"Airbnb","role":"Operations Analyst","status":"Pending","interviewDate":"","appliedDate":"2026-06-24"},
+  {"id":5,"company":"Dropbox","role":"Data Coordinator","status":"Rejected","interviewDate":"","appliedDate":"2026-06-14"}
+]

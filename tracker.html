@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Application Tracker | FreshHire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/tracker.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen"><div class="loader"></div></div>
+    <div class="dashboard-shell">
+      <aside class="sidebar">
+        <a class="brand" href="index.html" style="margin-bottom: 24px; display:inline-flex;"><span class="brand-mark"><i class="fa-solid fa-rocket"></i></span> FreshHire</a>
+        <div class="sidebar-links">
+          <a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a>
+          <a href="jobs.html"><i class="fa-solid fa-briefcase"></i> Jobs</a>
+          <a href="companies.html"><i class="fa-solid fa-building"></i> Companies</a>
+          <a class="active" href="tracker.html"><i class="fa-solid fa-chart-line"></i> Tracker</a>
+          <a href="resume.html"><i class="fa-solid fa-file-lines"></i> Resume</a>
+          <a href="notes.html"><i class="fa-solid fa-bookmark"></i> Notes</a>
+          <a href="analytics.html"><i class="fa-solid fa-chart-pie"></i> Analytics</a>
+          <a href="profile.html"><i class="fa-solid fa-user"></i> Profile</a>
+          <a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a>
+        </div>
+      </aside>
+      <main class="main-content">
+        <div class="navbar" style="padding:0 0 16px;">
+          <div>
+            <h2 style="margin:0;">Application tracker</h2>
+            <p style="margin:4px 0 0; color:var(--muted);">Track every application from submission to interview.</p>
+          </div>
+          <div class="nav-actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+            <a class="btn btn-primary" href="jobs.html">Add application</a>
+          </div>
+        </div>
+        <section class="stats-strip">
+          <div class="metric-card card"><div class="badge"><i class="fa-solid fa-file-circle-plus"></i> Total</div><div class="value" id="totalApplications">0</div></div>
+          <div class="metric-card card"><div class="badge success"><i class="fa-solid fa-check"></i> Interviews</div><div class="value" id="interviewCount">0</div></div>
+          <div class="metric-card card"><div class="badge warning"><i class="fa-solid fa-clock"></i> Pending</div><div class="value" id="pendingCount">0</div></div>
+          <div class="metric-card card"><div class="badge danger"><i class="fa-solid fa-fire"></i> Offers</div><div class="value" id="offerCount">0</div></div>
+        </section>
+        <section class="card panel">
+          <div class="section-title"><div><h3>Applications</h3><p>Search, sort, filter, and paginate your application history.</p></div></div>
+          <div class="filters" style="grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 16px;">
+            <div class="filter-group"><label>Search</label><input id="trackerSearch" placeholder="Company or role" /></div>
+            <div class="filter-group"><label>Status</label><select id="trackerStatus"><option value="">All</option><option>Applied</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></div>
+            <div class="filter-group"><label>Sort</label><select id="trackerSort"><option value="date">Latest</option><option value="company">Company</option><option value="status">Status</option></select></div>
+            <div class="filter-group"><label>Per page</label><select id="trackerPerPage"><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option></select></div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Interview Date</th><th>Applied</th><th>Actions</th></tr></thead>
+              <tbody id="applicationsTable"></tbody>
+            </table>
+          </div>
+          <div class="pagination" id="trackerPagination"></div>
+        </section>
+      </main>
+    </div>
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="js/app.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/tracker.js"></script>
+  </body>
+</html>

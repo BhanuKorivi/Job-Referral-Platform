@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FreshHire | Job Referral Platform for Freshers</title>
+    <meta name="description" content="FreshHire helps fresh graduates discover jobs, get referrals, manage resumes, and track applications in one elegant platform." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen"><div class="loader"></div></div>
+    <header class="header-nav">
+      <div class="container navbar">
+        <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-rocket"></i></span> FreshHire</a>
+        <nav class="nav-links">
+          <a href="index.html" class="active">Home</a>
+          <a href="jobs.html">Jobs</a>
+          <a href="companies.html">Companies</a>
+          <a href="about.html">About</a>
+          <a href="login.html">Login</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+          <a class="btn btn-primary" href="signup.html">Get Started</a>
+          <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div>
+          <div class="badge"><i class="fa-solid fa-bolt"></i> Built for ambitious freshers</div>
+          <h1>Get hired faster with referrals, resumes, and interviews in one place.</h1>
+          <p>FreshHire helps early-career talent discover entry-level opportunities, request referrals, manage documents, and stay on top of every application with clarity.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="signup.html"><i class="fa-solid fa-arrow-right"></i> Start Free</a>
+            <a class="btn btn-outline" href="jobs.html"><i class="fa-solid fa-briefcase"></i> Browse Jobs</a>
+          </div>
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong>24k+</strong>
+              <div>Freshers helped</div>
+            </div>
+            <div class="stat-box">
+              <strong>92%</strong>
+              <div>Referral success</div>
+            </div>
+            <div class="stat-box">
+              <strong>4.9/5</strong>
+              <div>Platform rating</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-panel glass card hero-card">
+          <div class="badge success"><i class="fa-solid fa-check"></i> AI Resume Match</div>
+          <h3 style="font-size:1.45rem; margin: 16px 0 10px;">Your profile is 86% aligned with top opportunities</h3>
+          <p style="color:var(--muted);">We highlight missing skills, recommend a stronger resume, and surface roles that need your exact experience.</p>
+          <div class="panel card" style="margin-top: 18px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+              <strong>Resume Score</strong>
+              <span class="badge">86/100</span>
+            </div>
+            <div class="progress-track"><div class="progress-fill" style="width:86%"></div></div>
+            <div class="job-meta" style="margin-top:12px;">
+              <span><i class="fa-solid fa-sparkles"></i> Missing Skills: React, SQL</span>
+              <span><i class="fa-solid fa-bullseye"></i> 7 matching jobs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-title">
+          <div>
+            <h2>Everything for your first career move</h2>
+            <p>From discovering roles to closing interviews, FreshHire helps you stay organized and confident.</p>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card card">
+            <div class="feature-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h3>Smart Job Discovery</h3>
+            <p>Filter by salary, location, remote flexibility, and experience level with live recommendations.</p>
+          </div>
+          <div class="feature-card card">
+            <div class="feature-icon"><i class="fa-solid fa-user-group"></i></div>
+            <h3>Fast Referral Requests</h3>
+            <p>Reach out to employees at your target companies with a polished referral workflow.</p>
+          </div>
+          <div class="feature-card card">
+            <div class="feature-icon"><i class="fa-solid fa-file-lines"></i></div>
+            <h3>Resume Intelligence</h3>
+            <p>Upload resumes, track scores, and improve them with actionable feedback and matching insights.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-title">
+          <div>
+            <h2>Featured companies</h2>
+            <p>Trusted startups and global brands are hiring fresh talent now.</p>
+          </div>
+          <a class="helper-link" href="companies.html">View all</a>
+        </div>
+        <div class="company-grid">
+          <div class="company-card card">
+            <div class="company-top">
+              <div>
+                <h3>Stripe</h3>
+                <p class="company-meta">Fintech • 2000+ employees</p>
+              </div>
+              <span class="badge">4.9 ★</span>
+            </div>
+            <p>Operations Analyst • 12 open roles</p>
+            <div class="company-actions"><a class="btn btn-secondary" href="company.html">View company</a></div>
+          </div>
+          <div class="company-card card">
+            <div class="company-top">
+              <div>
+                <h3>Notion</h3>
+                <p class="company-meta">Product • 1000+ employees</p>
+              </div>
+              <span class="badge">4.8 ★</span>
+            </div>
+            <p>Customer Success Intern • 8 open roles</p>
+            <div class="company-actions"><a class="btn btn-secondary" href="company.html">View company</a></div>
+          </div>
+          <div class="company-card card">
+            <div class="company-top">
+              <div>
+                <h3>Linear</h3>
+                <p class="company-meta">B2B SaaS • 500+ employees</p>
+              </div>
+              <span class="badge">4.7 ★</span>
+            </div>
+            <p>Software Engineer Intern • 6 open roles</p>
+            <div class="company-actions"><a class="btn btn-secondary" href="company.html">View company</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-title">
+          <div>
+            <h2>Featured jobs</h2>
+            <p>High-signal roles handpicked for fresh graduates and early-career candidates.</p>
+          </div>
+          <a class="helper-link" href="jobs.html">Explore all</a>
+        </div>
+        <div class="job-grid">
+          <div class="job-card card">
+            <div class="job-top">
+              <div>
+                <h3>Product Analyst</h3>
+                <p class="company-meta">Stripe • Remote • Full-time</p>
+              </div>
+              <span class="badge">$92k</span>
+            </div>
+            <div class="job-tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Analytics</span></div>
+            <div class="job-actions"><a class="btn btn-primary" href="job-details.html">View details</a><a class="btn btn-outline" href="referral.html">Request referral</a></div>
+          </div>
+          <div class="job-card card">
+            <div class="job-top">
+              <div>
+                <h3>Associate Software Engineer</h3>
+                <p class="company-meta">Linear • Hybrid • Internship</p>
+              </div>
+              <span class="badge">$78k</span>
+            </div>
+            <div class="job-tags"><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">APIs</span></div>
+            <div class="job-actions"><a class="btn btn-primary" href="job-details.html">View details</a><a class="btn btn-outline" href="referral.html">Request referral</a></div>
+          </div>
+          <div class="job-card card">
+            <div class="job-top">
+              <div>
+                <h3>Customer Success Associate</h3>
+                <p class="company-meta">Notion • Remote • Entry-level</p>
+              </div>
+              <span class="badge">$70k</span>
+            </div>
+            <div class="job-tags"><span class="tag">Communication</span><span class="tag">Support</span><span class="tag">CRM</span></div>
+            <div class="job-actions"><a class="btn btn-primary" href="job-details.html">View details</a><a class="btn btn-outline" href="referral.html">Request referral</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-title">
+          <div>
+            <h2>What freshers say</h2>
+            <p>Trusted by talent building their first career story.</p>
+          </div>
+        </div>
+        <div class="testimonial-grid grid-3">
+          <div class="testimonial-card card">
+            <p>“I landed my first offer in three weeks using FreshHire’s referral workflow and resume coaching.”</p>
+            <strong>— Nisha, Product Analyst</strong>
+          </div>
+          <div class="testimonial-card card">
+            <p>“The dashboard made it effortless to track interviews and follow up with recruiters.”</p>
+            <strong>— Arjun, Software Intern</strong>
+          </div>
+          <div class="testimonial-card card">
+            <p>“It feels more premium and more useful than any other career platform I’ve tried.”</p>
+            <strong>— Priya, Customer Success Associate</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="panel card" style="padding: 34px;">
+          <div class="section-title">
+            <div>
+              <h2>Frequently asked questions</h2>
+              <p>Everything you need to know before you begin.</p>
+            </div>
+          </div>
+          <div class="accordion">
+            <div class="accordion-item open">
+              <div class="accordion-header"><strong>Is FreshHire free for fresh graduates?</strong><i class="fa-solid fa-plus"></i></div>
+              <div class="accordion-body"><p>Yes, the core experience is free and designed for candidates building their first professional profile.</p></div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header"><strong>Can I upload multiple resumes?</strong><i class="fa-solid fa-plus"></i></div>
+              <div class="accordion-body"><p>Absolutely. You can upload, preview, replace, and manage multiple versions in the Resume Manager.</p></div>
+            </div>
+            <div class="accordion-item">
+              <div class="accordion-header"><strong>How do referrals work?</strong><i class="fa-solid fa-plus"></i></div>
+              <div class="accordion-body"><p>Submit a referral request with your resume and a short note, then track its status in your dashboard.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="section" style="padding-top: 10px;">
+      <div class="container card" style="padding:24px 28px; display:flex; justify-content:space-between; gap: 16px; flex-wrap:wrap;">
+        <div>
+          <strong>FreshHire</strong>
+          <div style="color: var(--muted); margin-top: 6px;">Helping freshers land their first job with confidence.</div>
+        </div>
+        <div style="display:flex; gap: 16px; color: var(--muted); flex-wrap:wrap;">
+          <a href="jobs.html">Jobs</a>
+          <a href="companies.html">Companies</a>
+          <a href="dashboard.html">Dashboard</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="fab" aria-label="Quick action"><i class="fa-solid fa-plus"></i></button>
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="js/app.js"></script>
+    <script src="js/storage.js"></script>
+  </body>
+</html>

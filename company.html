@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Details | FreshHire</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/jobs.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen"><div class="loader"></div></div>
+    <header class="header-nav">
+      <div class="container navbar">
+        <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-rocket"></i></span> FreshHire</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="jobs.html">Jobs</a>
+          <a href="companies.html" class="active">Companies</a>
+          <a href="dashboard.html">Dashboard</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
+          <a class="btn btn-primary" href="jobs.html">View jobs</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section">
+      <div class="company-hero card panel">
+        <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+          <div class="logo">S</div>
+          <div>
+            <h2 style="margin:0;">Stripe</h2>
+            <p style="margin:6px 0; color: var(--muted);">Fintech • San Francisco • 2,000+ employees</p>
+          </div>
+        </div>
+        <div class="job-actions">
+          <button class="btn btn-primary"><i class="fa-solid fa-plus"></i> Follow company</button>
+          <a class="btn btn-outline" href="#"><i class="fa-solid fa-link"></i> Visit website</a>
+        </div>
+      </div>
+      <div class="job-detail-shell">
+        <div class="job-detail-card card">
+          <h3>About the company</h3>
+          <p style="color: var(--muted);">Stripe empowers ambitious companies to build online experiences, with a strong emphasis on product craft and data-driven decision making.</p>
+          <div class="detail-list">
+            <div class="detail-item"><span>Open positions</span><strong>12</strong></div>
+            <div class="detail-item"><span>Employee count</span><strong>2,000+</strong></div>
+            <div class="detail-item"><span>Rating</span><strong>4.9/5</strong></div>
+          </div>
+          <div class="image-grid">
+            <div class="img-box">HQ Office</div>
+            <div class="img-box">Team Space</div>
+          </div>
+        </div>
+        <div class="company-overview-card card">
+          <h3>Open positions</h3>
+          <div class="job-card card" style="margin-top: 12px; padding: 16px;">
+            <h4>Operations Analyst</h4>
+            <p class="company-meta">Remote • Full-time</p>
+            <div class="job-actions"><a class="btn btn-primary" href="job-details.html">Apply</a></div>
+          </div>
+          <div class="job-card card" style="margin-top: 12px; padding: 16px;">
+            <h4>Product Associate</h4>
+            <p class="company-meta">Hybrid • Entry-level</p>
+            <div class="job-actions"><a class="btn btn-primary" href="job-details.html">Apply</a></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="js/app.js"></script>
+  </body>
+</html>

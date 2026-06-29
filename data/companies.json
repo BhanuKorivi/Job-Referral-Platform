@@ -1,0 +1,8 @@
+[
+  {"id":1,"name":"Stripe","industry":"Fintech","location":"San Francisco","size":"2000+","rating":4.9,"openRoles":12},
+  {"id":2,"name":"Linear","industry":"Productivity","location":"New York","size":"500+","rating":4.8,"openRoles":8},
+  {"id":3,"name":"Notion","industry":"SaaS","location":"Remote","size":"1000+","rating":4.7,"openRoles":6},
+  {"id":4,"name":"Airbnb","industry":"Travel","location":"Austin","size":"5000+","rating":4.9,"openRoles":15},
+  {"id":5,"name":"Dropbox","industry":"Cloud","location":"Seattle","size":"3000+","rating":4.6,"openRoles":9},
+  {"id":6,"name":"Plaid","industry":"Fintech","location":"Remote","size":"1000+","rating":4.8,"openRoles":5}
+]
